@@ -1,0 +1,12 @@
+{
+  "name": "your-name-data-structures",
+  "version": "1.0.0",
+  "description": "Stack, Queue and Linked List for Node.js",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "start": "node examples/usage.js"
+  },
+  "license": "MIT"
+}
