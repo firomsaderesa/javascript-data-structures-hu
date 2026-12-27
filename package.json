@@ -1,12 +1,28 @@
+
 {
-  "name": "your-name-data-structures",
+  "name": "javascript-data-structures-hu",
   "version": "1.0.0",
-  "description": "Stack, Queue and Linked List for Node.js",
+  "description": "A reusable JavaScript library implementing Stack, Queue and Linked List",
   "type": "module",
+  "main": "./src/index.js",
   "exports": "./src/index.js",
-  "files": ["src"],
+ "files": [
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+],
   "scripts": {
-    "start": "node examples/usage.js"
+    "start": "node examples/usage.js",
+    "example": "node examples/usage.js"
   },
+  "keywords": [
+    "javascript",
+    "data-structures",
+    "stack",
+    "queue",
+    "linked-list"
+  ],
   "license": "MIT"
 }
